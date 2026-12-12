@@ -1,0 +1,14 @@
+{
+  "agent": "scripted",
+  "fixture": "demo/scripted/fix.2.patch",
+  "is_error": false,
+  "iteration": 2,
+  "stage": "fix",
+  "structured_output": {
+    "files_changed": [
+      "src/calc/core.py"
+    ],
+    "summary": "applied scripted fixture fix.2.patch"
+  },
+  "subtype": "success"
+}

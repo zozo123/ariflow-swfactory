@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "base": "0f998c2e0da544c63dd82615398665a4557ec160",
+  "tested_head": "6cc7e51fc2afbd64aed4dd1662502f349d813311",
+  "mode": "cases",
+  "unmeasured": null,
+  "base_passed": 3,
+  "candidate_passed": 7,
+  "regressions": 0,
+  "findings": []
+}

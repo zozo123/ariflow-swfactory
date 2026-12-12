@@ -1,0 +1,76 @@
+{
+  "run_id": "5a03978b",
+  "issue_id": "DEMO-1",
+  "blueprint": "factory",
+  "agent": "scripted",
+  "sandbox": "local",
+  "sandbox_name": "local:work",
+  "scm": "local",
+  "started": "2026-12-12T14:27:30+00:00",
+  "finished": "2026-12-12T14:27:38+00:00",
+  "stage_durations_s": {
+    "intent": 0.116,
+    "spec": 0.418,
+    "plan": 0.601,
+    "build_and_test": 2.226,
+    "review": 0.572
+  },
+  "stage_status": {
+    "intent": "ok",
+    "spec": "ok",
+    "plan": "ok",
+    "build_and_test": "ok",
+    "review": "ok"
+  },
+  "cycle_s": 3.933,
+  "iterations": 2,
+  "first_pass_ci": false,
+  "tests_passed": true,
+  "findings_by_severity": {
+    "blocker": 0,
+    "major": 1,
+    "minor": 0,
+    "nit": 3
+  },
+  "blockers": 0,
+  "review_fixes": 0,
+  "ratchet_reverts": 0,
+  "review_reverted_fixes": 0,
+  "denied_tool_calls": 0,
+  "total_cost_usd": 0.0,
+  "approvers": [
+    "replay:scripted-replay",
+    "replay:scripted-replay"
+  ],
+  "approvals": [
+    {
+      "gate": "intent",
+      "decision": "approve",
+      "actor": "replay:scripted-replay",
+      "at": "2026-12-12T14:27:33.402416Z",
+      "artifact_sha256": "36457628a5adce616a0d947a3277f2e7fd433d48b496be4af06c3351bd19b138",
+      "mode": "replay",
+      "cell_id": null,
+      "cell_epoch": null,
+      "inputs_digest": "inputs:c4c82bc51269c1bde605722f2a6d1359f4af08fe9ede41e8a083b52f5d2bf209",
+      "responded_at": null
+    },
+    {
+      "gate": "plan",
+      "decision": "approve",
+      "actor": "replay:scripted-replay",
+      "at": "2026-12-12T14:27:34.627223Z",
+      "artifact_sha256": "ec08e0b0686a1704b2bd7392cd21a4c4c4825798a95948eaa12cae04d557e677",
+      "mode": "replay",
+      "cell_id": null,
+      "cell_epoch": null,
+      "inputs_digest": "inputs:c4c82bc51269c1bde605722f2a6d1359f4af08fe9ede41e8a083b52f5d2bf209",
+      "responded_at": null
+    }
+  ],
+  "inputs_digest": "inputs:c4c82bc51269c1bde605722f2a6d1359f4af08fe9ede41e8a083b52f5d2bf209",
+  "policy_sha256": "1924e2bea18d0a95a7e4aed4c55d5ae6beb0fa31b6dedf4139ebfa61e7590887",
+  "adherence": "adherent",
+  "agent_calls": 5,
+  "model_turns": 0
+}

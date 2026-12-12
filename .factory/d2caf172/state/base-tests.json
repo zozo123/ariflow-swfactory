@@ -1,0 +1,1 @@
+{"base": "74e6ef1f5dc72d72a8b16a83d4cc91de0363cf6f", "passed": 3, "passing": ["pytest/tests.test_core::test_compound_annual", "pytest/tests.test_core::test_negative_rejected", "pytest/tests.test_core::test_simple_interest"], "report_valid": true}

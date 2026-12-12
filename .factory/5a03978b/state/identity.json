@@ -1,0 +1,10 @@
+{
+  "schema": 3,
+  "run_id": "5a03978b",
+  "blueprint": "factory",
+  "issue_id": "DEMO-1",
+  "repo": "zozo123/ariflow-swfactory",
+  "target_dir": "demo/target",
+  "base_branch": "main",
+  "policy_sha256": "1924e2bea18d0a95a7e4aed4c55d5ae6beb0fa31b6dedf4139ebfa61e7590887"
+}

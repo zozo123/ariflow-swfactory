@@ -1,0 +1,48 @@
+{
+  "agent": "scripted",
+  "fixture": "demo/scripted/review.json",
+  "is_error": false,
+  "iteration": 1,
+  "stage": "review",
+  "structured_output": {
+    "findings": [
+      {
+        "detail": "Spec R4 allows negative values but every test uses a positive `old`; percent_change(-100, -50) == -0.5 is unproven. Add one assertion with a negative baseline.",
+        "file": "tests/test_percent_change.py",
+        "line": 14,
+        "severity": "major",
+        "title": "No test for a negative baseline"
+      },
+      {
+        "detail": "Stating `percent_change(200, 150) == -0.25` in the docstring makes the sign convention unambiguous for readers.",
+        "file": "src/calc/core.py",
+        "line": 19,
+        "severity": "nit",
+        "title": "Docstring could show the decrease example"
+      },
+      {
+        "detail": "`callable(calc.percent_change)` is a cheap extra assertion; not required.",
+        "file": "tests/test_percent_change.py",
+        "line": 7,
+        "severity": "nit",
+        "title": "test_exported could also assert callability"
+      },
+      {
+        "detail": "`pytest.raises(ValueError, match=\"non-zero\")` pins the message the spec names.",
+        "file": "tests/test_percent_change.py",
+        "line": 18,
+        "severity": "nit",
+        "title": "Match the ValueError message"
+      },
+      {
+        "detail": "`__all__` is alphabetical; keep it that way when the next function lands.",
+        "file": "src/calc/__init__.py",
+        "line": 5,
+        "severity": "nit",
+        "title": "__all__ ordering"
+      }
+    ],
+    "verdict": "approve"
+  },
+  "subtype": "success"
+}

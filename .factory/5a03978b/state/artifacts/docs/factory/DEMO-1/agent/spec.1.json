@@ -1,0 +1,9 @@
+{
+  "agent": "scripted",
+  "fixture": "demo/scripted/spec.md",
+  "is_error": false,
+  "iteration": 1,
+  "stage": "spec",
+  "structured_output": null,
+  "subtype": "success"
+}

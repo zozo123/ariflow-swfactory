@@ -1,0 +1,26 @@
+[
+  {
+    "gate": "intent",
+    "decision": "approve",
+    "actor": "replay:scripted-replay",
+    "at": "2026-12-12T13:59:47.378260Z",
+    "artifact_sha256": "81027d50ffdffa6d4839a11d5eab33f8429a599b7caacf685239f9f7b3737b17",
+    "mode": "replay",
+    "cell_id": null,
+    "cell_epoch": null,
+    "inputs_digest": "inputs:c4c82bc51269c1bde605722f2a6d1359f4af08fe9ede41e8a083b52f5d2bf209",
+    "responded_at": null
+  },
+  {
+    "gate": "plan",
+    "decision": "approve",
+    "actor": "replay:scripted-replay",
+    "at": "2026-12-12T13:59:48.360530Z",
+    "artifact_sha256": "ec08e0b0686a1704b2bd7392cd21a4c4c4825798a95948eaa12cae04d557e677",
+    "mode": "replay",
+    "cell_id": null,
+    "cell_epoch": null,
+    "inputs_digest": "inputs:c4c82bc51269c1bde605722f2a6d1359f4af08fe9ede41e8a083b52f5d2bf209",
+    "responded_at": null
+  }
+]

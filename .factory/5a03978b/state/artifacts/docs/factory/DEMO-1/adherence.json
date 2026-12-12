@@ -1,0 +1,124 @@
+{
+  "checks": [
+    {
+      "evidence": [
+        "pass: stage intent recorded ok",
+        "pass: stage spec recorded ok",
+        "pass: stage plan recorded ok",
+        "pass: stage build_and_test recorded ok",
+        "pass: stage review recorded ok",
+        "pass: 5 settled call(s) each left an envelope"
+      ],
+      "name": "participation",
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "pass: 5 call(s) ran inside a stage operation allowed to invoke their role"
+      ],
+      "name": "delegation",
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "pass: 2 commit(s) base..HEAD stayed inside their role's boundary",
+        "pass: read-only call spec.1 left the worktree unchanged",
+        "pass: read-only call plan.1 left the worktree unchanged",
+        "pass: read-only call review.1 left the worktree unchanged"
+      ],
+      "name": "role_boundary",
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "n/a: spec.1: agent 'scripted' leaves no Claude tool envelope",
+        "n/a: plan.1: agent 'scripted' leaves no Claude tool envelope",
+        "n/a: build.1: agent 'scripted' leaves no Claude tool envelope",
+        "n/a: fix.2: agent 'scripted' leaves no Claude tool envelope",
+        "n/a: review.1: agent 'scripted' leaves no Claude tool envelope"
+      ],
+      "name": "tool_boundary",
+      "status": "n/a"
+    },
+    {
+      "evidence": [
+        "pass: 5 call(s) settled within their reservation",
+        "pass: run charged 0.0000 of 8.0000 USD"
+      ],
+      "name": "budget",
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "pass: gate intent: decision bound to intent.md as published",
+        "pass: gate intent: decision given for the accepted inputs",
+        "pass: gate plan: decision bound to plan.md as published",
+        "pass: gate plan: decision given for the accepted inputs",
+        "pass: spec.1 ran after its 1 preceding gate(s) were recorded",
+        "pass: plan.1 ran after its 1 preceding gate(s) were recorded",
+        "pass: build.1 ran after its 2 preceding gate(s) were recorded",
+        "pass: fix.2 ran after its 2 preceding gate(s) were recorded",
+        "pass: review.1 ran after its 2 preceding gate(s) were recorded"
+      ],
+      "name": "information_flow",
+      "status": "pass"
+    }
+  ],
+  "line": {
+    "blueprint": "factory",
+    "gates": [
+      "intent",
+      "plan"
+    ],
+    "notes": [],
+    "order": [
+      "intent",
+      "spec",
+      "plan",
+      "build_and_test",
+      "review",
+      "deliver"
+    ],
+    "required": [
+      "intent",
+      "spec",
+      "plan",
+      "build_and_test",
+      "review"
+    ]
+  },
+  "per_role": {
+    "build": {
+      "calls": 1,
+      "cost_usd": 0.0,
+      "reserved_usd": 2.0,
+      "unreconciled_usd": 0.0
+    },
+    "fix": {
+      "calls": 1,
+      "cost_usd": 0.0,
+      "reserved_usd": 2.0,
+      "unreconciled_usd": 0.0
+    },
+    "plan": {
+      "calls": 1,
+      "cost_usd": 0.0,
+      "reserved_usd": 2.0,
+      "unreconciled_usd": 0.0
+    },
+    "review": {
+      "calls": 1,
+      "cost_usd": 0.0,
+      "reserved_usd": 2.0,
+      "unreconciled_usd": 0.0
+    },
+    "spec": {
+      "calls": 1,
+      "cost_usd": 0.0,
+      "reserved_usd": 2.0,
+      "unreconciled_usd": 0.0
+    }
+  },
+  "schema_version": 1,
+  "verdict": "adherent"
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "head": "6cc7e51fc2afbd64aed4dd1662502f349d813311",
+  "evidence": "junit",
+  "summary": {
+    "requirements": 5,
+    "untested_requirements": 1,
+    "acceptance_tests": 4,
+    "missing_acceptance_tests": 0
+  },
+  "requirements": [
+    {
+      "requirement": "R1",
+      "text": "`percent_change(old: float, new: float) -> float` is exported from `calc`.",
+      "in_spec": true,
+      "planned_tests": [
+        {
+          "test": "test_exported",
+          "status": "passed",
+          "cases": [
+            "pytest/tests.test_percent_change::test_exported"
+          ],
+          "case_count": 1
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "requirement": "R2",
+      "text": "Returns `(new - old) / old`.",
+      "in_spec": true,
+      "planned_tests": [
+        {
+          "test": "test_increase",
+          "status": "passed",
+          "cases": [
+            "pytest/tests.test_percent_change::test_increase"
+          ],
+          "case_count": 1
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "requirement": "R3",
+      "text": "`old == 0` raises `ValueError(\"old must be non-zero\")`.",
+      "in_spec": true,
+      "planned_tests": [
+        {
+          "test": "test_zero_old_raises",
+          "status": "passed",
+          "cases": [
+            "pytest/tests.test_percent_change::test_zero_old_raises"
+          ],
+          "case_count": 1
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "requirement": "R4",
+      "text": "Negative and decreasing values are allowed: `percent_change(200, 150) == -0.25`.",
+      "in_spec": true,
+      "planned_tests": [
+        {
+          "test": "test_decrease",
+          "status": "passed",
+          "cases": [
+            "pytest/tests.test_percent_change::test_decrease"
+          ],
+          "case_count": 1
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "requirement": "R5",
+      "text": "Docstring states that the result is a fraction, not a percent.",
+      "in_spec": true,
+      "planned_tests": [],
+      "status": "untested"
+    }
+  ]
+}

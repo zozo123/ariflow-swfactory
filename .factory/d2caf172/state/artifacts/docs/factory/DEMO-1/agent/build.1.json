@@ -1,0 +1,16 @@
+{
+  "agent": "scripted",
+  "fixture": "demo/scripted/build.1.patch",
+  "is_error": false,
+  "iteration": 1,
+  "stage": "build",
+  "structured_output": {
+    "files_changed": [
+      "src/calc/__init__.py",
+      "src/calc/core.py",
+      "tests/test_percent_change.py"
+    ],
+    "summary": "applied scripted fixture build.1.patch"
+  },
+  "subtype": "success"
+}

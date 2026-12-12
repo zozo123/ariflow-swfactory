@@ -1,0 +1,43 @@
+{
+  "blockers": [],
+  "criteria": [
+    {
+      "criterion": "R1",
+      "evidence": [
+        "test_exported: passed"
+      ],
+      "status": "pass"
+    },
+    {
+      "criterion": "R2",
+      "evidence": [
+        "test_increase: passed"
+      ],
+      "status": "pass"
+    },
+    {
+      "criterion": "R3",
+      "evidence": [
+        "test_zero_old_raises: passed"
+      ],
+      "status": "pass"
+    },
+    {
+      "criterion": "R4",
+      "evidence": [
+        "test_decrease: passed"
+      ],
+      "status": "pass"
+    },
+    {
+      "criterion": "R5",
+      "evidence": [
+        "no planned acceptance test"
+      ],
+      "status": "untested"
+    }
+  ],
+  "delivery_blockers": [],
+  "schema_version": 1,
+  "verdict": "pass"
+}

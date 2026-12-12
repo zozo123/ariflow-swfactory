@@ -1,0 +1,11 @@
+{
+  "test": "uv run --group dev python -m compileall -q -f --invalidation-mode checked-hash src && uv run --group dev pytest --junitxml=.factory/junit.xml",
+  "lint": "uv run --group dev python -m compileall -q src",
+  "junit": ".factory/junit.xml",
+  "source": "src",
+  "tests_dir": "tests",
+  "protected": [
+    "factory.toml",
+    "tests"
+  ]
+}

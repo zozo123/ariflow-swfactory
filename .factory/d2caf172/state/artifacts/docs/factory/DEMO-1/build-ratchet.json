@@ -1,0 +1,47 @@
+{
+  "best": {
+    "agent_call": "fix.2",
+    "head": "da783bdd18215c902f1e691f5e85c89ce8949db4",
+    "iteration": 2
+  },
+  "gain_per_loss": 3,
+  "iterations": [
+    {
+      "agent_call": "build.1",
+      "errors": 0,
+      "failed": 2,
+      "head": "b36328b05fc9faab139ed8f345f5b91275b1fb08",
+      "iteration": 1,
+      "ok": false,
+      "passed": 5,
+      "reason": "first candidate",
+      "report_valid": true,
+      "skipped": 0,
+      "verdict": "kept"
+    },
+    {
+      "agent_call": "fix.2",
+      "best_passed": 5,
+      "candidate_passed": 7,
+      "errors": 0,
+      "failed": 0,
+      "gained": [
+        "pytest/tests.test_percent_change::test_decrease",
+        "pytest/tests.test_percent_change::test_increase"
+      ],
+      "gained_count": 2,
+      "head": "da783bdd18215c902f1e691f5e85c89ce8949db4",
+      "iteration": 2,
+      "lost": [],
+      "lost_count": 0,
+      "ok": true,
+      "passed": 7,
+      "reason": "lost no passing test, gained 2",
+      "report_valid": true,
+      "skipped": 0,
+      "verdict": "kept"
+    }
+  ],
+  "reverts": 0,
+  "schema_version": 1
+}
